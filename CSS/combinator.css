@@ -1,0 +1,23 @@
+.container{
+    height:500px;
+
+    border:2px solid green;
+
+}
+.container1{
+    display: inline-block;
+    height:500px;
+    width:600px;
+    border:2px solid red;
+}
+.container1>img{
+    height:500px;
+    width:600px;
+}
+.container2{
+    display:inline-block;
+    height:500px;
+    width:600px;
+    border:2px solid yellow;
+}
+

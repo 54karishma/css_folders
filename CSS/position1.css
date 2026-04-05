@@ -1,0 +1,36 @@
+.container{
+    height:500px;
+    width:300px;
+    border:5px solid black;
+    border-radius:20px;
+    margin-left: 500px; 
+
+}
+.header{
+    background-color:green;
+
+}
+.header>p{
+    display:inline-block;
+    padding:10px;  
+}
+.header>i{
+    padding:10px 10px 10px 10px;
+}
+.container1>p{
+    padding-left:100px;
+    position:sticky;
+}
+.msg{
+    padding-left:200px;
+}
+.msg2{
+    padding-left:180px;
+}
+.container2>p{
+    padding-left:100px;
+    position:sticky;
+
+}
+
+

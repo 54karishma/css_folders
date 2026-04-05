@@ -1,0 +1,23 @@
+.container{
+    display:flex;
+    background-color: black;
+    justify-content:space-between; 
+}
+.container1{
+    display:flex;
+    color:white;
+    justify-content:space-around;
+    /* border:2px solid white;
+    width:800px; */
+    padding-left:50px;
+
+}
+.container2{
+    display:flex;
+    color:white;
+    font-size: 30px;
+    /* justify-content:end; */
+}
+.container1>p{
+    padding:10px;
+}

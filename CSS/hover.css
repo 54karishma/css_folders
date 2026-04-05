@@ -1,0 +1,70 @@
+.container{
+    height:500px;
+    width:1100px;
+    border:2px solid brown;
+}
+.container1{
+    display:inline-block;
+    height:200px;
+    width:250px;
+    border:2px solid green;
+    
+}
+.container2{
+    display:inline-block;
+    height:200px;
+    width:250px;
+    border:2px solid green;
+}
+.container3{
+    display:inline-block;
+    height:200px;
+    width:250px;
+    border:2px solid green;
+}
+.container4{
+    display:inline-block; 
+    height:200px;
+    width:250px;
+    border:2px solid green;
+}
+img{
+    width: 250px;
+    height:200px;
+}
+.container5{
+    display:inline-block;
+   
+    height:200px;
+    width:250px;
+    border:2px solid green;
+}
+.container6{
+    display:inline-block;
+    height:200px;
+    width:250px;
+    border:2px solid green;
+}
+.container7{
+    display:inline-block;
+    height:200px;
+    width:250px;
+    border:2px solid green;
+}
+.container8{
+    display:inline-block;
+    height:200px;
+    width:250px;
+    border:2px solid green;
+}
+.container1>img:hover{
+    display:none;
+}
+.container1>img:hover{
+
+    background-color: brown;
+
+}
+
+
+
